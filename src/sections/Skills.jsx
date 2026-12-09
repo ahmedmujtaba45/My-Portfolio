@@ -12,33 +12,51 @@ export default function Skills() {
             <div className="h-px w-12 bg-accent/60" />
           </div>
           <h2 className="font-display text-5xl lg:text-6xl font-bold text-cream mb-3">
-            Tech <span className="italic text-cream/40">Stack</span>
+            Skills <span className="italic text-cream/40">& Strengths</span>
           </h2>
           <div className="section-line" />
         </RevealSection>
 
         {/* Skills Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {skills.map((group, i) => (
-            <RevealSection key={group.category} delay={i * 100}>
-              <div className="border border-white/10 bg-card p-6 h-full group hover:border-accent/30 transition-all duration-500">
+            <RevealSection
+              key={group.category}
+              delay={i * 100}
+              className={group.primary ? "md:col-span-2" : ""}
+            >
+              <div
+                className={`border bg-card p-6 h-full group transition-all duration-500 ${
+                  group.primary
+                    ? "border-accent/40 hover:border-accent/70"
+                    : "border-white/10 hover:border-accent/30"
+                }`}
+              >
                 {/* Icon + Category */}
-                <div className="flex items-center gap-3 mb-5 pb-4 border-b border-white/10">
+                <div className="flex flex-wrap items-center gap-3 mb-5 pb-4 border-b border-white/10">
                   <span className="font-mono text-lg text-accent">{group.icon}</span>
                   <h3 className="font-body font-semibold text-cream text-sm tracking-wide">
                     {group.category}
                   </h3>
+                  {group.primary && (
+                    <span className="font-mono text-[10px] text-accent tracking-widest uppercase border border-accent/30 px-2 py-1">
+                      Primary
+                    </span>
+                  )}
                 </div>
 
                 {/* Skill Items */}
-                <ul className="space-y-2.5">
-                  {group.items.map((skill, j) => (
-                    <li key={skill} className="flex items-center gap-3">
-                      <div
-                        className="h-px bg-accent/40 transition-all duration-500 group-hover:bg-accent/70"
-                        style={{ width: `${30 + ((j * 17 + i * 11) % 40)}%` }}
-                      />
-                      <span className="font-body text-sm text-cream/70">{skill}</span>
+                <ul className="flex flex-wrap gap-2">
+                  {group.items.map((skill) => (
+                    <li
+                      key={skill}
+                      className={`font-body text-sm px-3 py-1.5 border transition-colors duration-300 ${
+                        group.primary
+                          ? "text-cream/80 border-accent/25 hover:border-accent/60"
+                          : "text-cream/70 border-white/10 hover:border-accent/40"
+                      }`}
+                    >
+                      {skill}
                     </li>
                   ))}
                 </ul>
@@ -46,39 +64,6 @@ export default function Skills() {
             </RevealSection>
           ))}
         </div>
-
-        {/* Proficiency visual */}
-        <RevealSection delay={400}>
-          <div className="mt-12 border border-white/10 bg-card p-8">
-            <h3 className="font-body font-semibold text-cream text-sm tracking-widest uppercase mb-6">
-              Core Proficiencies
-            </h3>
-            <div className="grid sm:grid-cols-2 gap-5">
-              {[
-                { skill: "HTML/CSS", pct: 95 },
-                { skill: "React / JavaScript", pct: 85 },
-                { skill: "Python", pct: 50 },
-                { skill: "Java", pct: 78 },
-                { skill: "AWS / Azure", pct: 65 },
-                { skill: "C# / PHP", pct: 75 },
-                { skill: "MySQL", pct: 80 },
-              ].map(({ skill, pct }) => (
-                <div key={skill}>
-                  <div className="flex justify-between items-center mb-2">
-                    <span className="font-body text-sm text-cream/70">{skill}</span>
-                    <span className="font-mono text-xs text-accent">{pct}%</span>
-                  </div>
-                  <div className="h-px bg-white/10 relative overflow-hidden">
-                    <div
-                      className="h-full bg-accent/60 transition-all duration-1000"
-                      style={{ width: `${pct}%` }}
-                    />
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </RevealSection>
       </div>
     </section>
   );

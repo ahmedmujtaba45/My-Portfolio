@@ -5,6 +5,7 @@ import { GitFork, ExternalLink, Terminal, Globe, Cpu, BookOpen } from "lucide-re
 
 const badgeIcons = {
   FYP: Terminal,
+  Hackathon: Cpu,
   "Web App": Globe,
   IoT: Cpu,
   Academic: BookOpen,
@@ -77,7 +78,7 @@ export default function Projects() {
                       {project.description}
                     </p>
 
-                    {/* Tech Stack */}
+                    {/* Project Skills */}
                     <div className="flex flex-wrap gap-2 mb-6">
                       {project.tech.map((t) => (
                         <span

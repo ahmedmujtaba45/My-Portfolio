@@ -21,9 +21,16 @@ export default function About() {
         <div className="grid lg:grid-cols-2 gap-16 items-start">
           {/* Background */}
           <RevealSection delay={100}>
-            <p className="font-body text-base lg:text-lg text-cream/70 leading-relaxed mb-8">
-              {about.background}
-            </p>
+            <div className="space-y-5 mb-8">
+              {about.background.map((paragraph) => (
+                <p
+                  key={paragraph}
+                  className="font-body text-base lg:text-lg text-cream/70 leading-relaxed"
+                >
+                  {paragraph}
+                </p>
+              ))}
+            </div>
 
             {/* Career Goals */}
             <div className="border border-white/10 p-6 mb-8 relative group hover:border-accent/40 transition-colors duration-500">
