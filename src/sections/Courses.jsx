@@ -25,7 +25,9 @@ export default function Courses() {
                   <div className="flex items-center gap-3">
                     <Award size={20} className="text-accent" />
                     <span className="font-mono text-xs text-accent tracking-widest uppercase">
-                      Professional Certificate
+                      {course.provider === "Coursera" || course.provider === "Forage"
+                        ? course.provider
+                        : "Professional Certificate"}
                     </span>
                   </div>
                   <span className="font-mono text-xs text-cream/40">{course.year}</span>

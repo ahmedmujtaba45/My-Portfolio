@@ -1,5 +1,5 @@
 import { RevealSection } from "../components/ScrollReveal";
-import { skills } from "../data/portfolio";
+import { languages, leadership, skills, softSkills } from "../data/portfolio";
 
 export default function Skills() {
   return (
@@ -64,6 +64,54 @@ export default function Skills() {
             </RevealSection>
           ))}
         </div>
+
+        <div className="grid md:grid-cols-2 gap-6 mt-6">
+          <RevealSection delay={300}>
+            <div className="border border-white/10 bg-card p-6 h-full">
+              <h3 className="font-body font-semibold text-cream text-sm tracking-wide mb-5 pb-4 border-b border-white/10">
+                Languages
+              </h3>
+              <div className="space-y-3">
+                {languages.map((language) => (
+                  <div key={language.name} className="flex items-center justify-between gap-4">
+                    <span className="text-cream/70 text-sm">{language.name}</span>
+                    <span className="font-mono text-xs text-accent">{language.level}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </RevealSection>
+
+          <RevealSection delay={400}>
+            <div className="border border-white/10 bg-card p-6 h-full">
+              <h3 className="font-body font-semibold text-cream text-sm tracking-wide mb-5 pb-4 border-b border-white/10">
+                Soft Skills
+              </h3>
+              <ul className="space-y-3">
+                {softSkills.map((skill) => (
+                  <li key={skill} className="flex items-center gap-3 text-cream/70 text-sm">
+                    <span className="w-1.5 h-1.5 rounded-full border border-accent" />
+                    {skill}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </RevealSection>
+        </div>
+
+        {leadership.map((item) => (
+          <RevealSection key={item.organization} delay={500}>
+            <div className="mt-6 border border-accent/30 bg-card p-6">
+              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                <h3 className="font-display text-xl font-semibold text-cream">
+                  {item.role} — {item.organization}
+                </h3>
+                <span className="font-mono text-xs text-accent">{item.period}</span>
+              </div>
+              <p className="font-body text-sm text-cream/60 mt-3">{item.description}</p>
+            </div>
+          </RevealSection>
+        ))}
       </div>
     </section>
   );

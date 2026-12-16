@@ -72,6 +72,9 @@ export default function Projects() {
                     <h3 className="font-display text-xl lg:text-2xl font-semibold text-cream mb-4 leading-snug">
                       {project.title}
                     </h3>
+                    {project.year && (
+                      <p className="font-mono text-xs text-cream/30 mb-3">{project.year}</p>
+                    )}
 
                     {/* Description */}
                     <p className="font-body text-sm text-cream/60 leading-relaxed mb-6">

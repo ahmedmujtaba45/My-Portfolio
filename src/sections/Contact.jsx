@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { RevealSection } from "../components/ScrollReveal";
 import { personal } from "../data/portfolio";
-import { Mail, GitFork, Link2, MapPin, ArrowRight, CheckCircle } from "lucide-react";
+import { Mail, GitFork, Link2, MapPin, ArrowRight, CheckCircle, Phone, Globe } from "lucide-react";
 
 export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
@@ -21,6 +21,12 @@ export default function Contact() {
 
   const contacts = [
     {
+      icon: Phone,
+      label: "Phone",
+      value: personal.phone,
+      href: `tel:${personal.phone.replace(/\s/g, "")}`,
+    },
+    {
       icon: Mail,
       label: "Email",
       value: personal.email,
@@ -37,6 +43,12 @@ export default function Contact() {
       label: "GitHub",
       value: "github.com/ahmedmujtaba45",
       href: personal.github,
+    },
+    {
+      icon: Globe,
+      label: "Portfolio",
+      value: "ahmed-mujtaba-portfolio.vercel.app",
+      href: personal.portfolio,
     },
     {
       icon: MapPin,
