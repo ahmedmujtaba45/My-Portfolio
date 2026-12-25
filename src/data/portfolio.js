@@ -17,7 +17,7 @@ export const about = {
   background: [
     "I'm a BS Software Engineering student at Capital University of Science and Technology (CUST), Islamabad. I have a strong interest in management, leadership, project coordination, and organizational development, complemented by my technical background in software engineering.",
     "I'm particularly interested in planning, organizing, team coordination, decision-making, problem-solving, and achieving organizational objectives. I enjoy taking initiative, working with people, and contributing to team success. My student leadership and volunteer experiences have encouraged me to develop these interests and strengthen my management abilities.",
-    "My technical foundation includes React.js, JavaScript, TypeScript, Tailwind CSS, HTML, and CSS. During my frontend development internship at AppInSnap, I contributed to an AI-powered Performance Evaluation System and gained practical experience in software development, API integration, and collaborative project work. I also have working knowledge of C#, .NET, and MySQL.",
+    "My technical foundation includes React.js, JavaScript, TypeScript, Tailwind CSS, HTML, and CSS. During my frontend development internship at APP IN SNAP (Pvt.) Limited, I contributed to an AI-powered Performance Evaluation System and gained practical experience in software development, API integration, and collaborative project work. I also have working knowledge of C#, .NET, and MySQL.",
     "Beyond technology and management, I enjoy technical documentation, report writing, academic writing, research, and creating professional presentations.",
   ],
   education: [
@@ -45,7 +45,7 @@ export const about = {
 export const experience = [
   {
     role: "Frontend Web Developer Intern",
-    company: "App In Snap, Islamabad",
+    company: "APP IN SNAP (Pvt.) Limited, Islamabad",
     period: "Jul – Sep 2026",
     description:
       "Developed React interfaces with C# and MySQL integration; worked with the team to add features and fix issues.",
@@ -63,7 +63,7 @@ export const courses = [
   {
     title: "Google Project Management Professional Certificate",
     provider: "Coursera",
-    year: "Enrolled",
+    year: "In Progress",
     description:
       "Professional certificate covering project planning, execution, risk management, and agile practices.",
   },
@@ -90,7 +90,7 @@ export const projects = [
     badge: "FYP",
     year: "2026/27",
     description:
-      "Final Year Project — A system that supports structured employee performance evaluation through qualitative feedback, quantitative KPIs, and behavioral data. The project uses NLP and machine learning concepts to produce clear, data-supported performance reports.",
+      "Final Year Project — Project Manager, Team Lead, and frontend developer in a three-member team building an NLP/ML evaluation system that automates employee performance evaluation. The system analyzes qualitative feedback, quantitative KPIs, and behavioral patterns to generate unbiased, data-supported performance reports.",
     tech: ["React.js", "TypeScript", "Tailwind CSS", "C#", "Python", "NLP", "Flask", "MySQL", "AWS", "GitHub"],
     github: null,
     demo: "https://ai-pet-mock-demo.vercel.app/",
@@ -166,6 +166,7 @@ export const skills = [
       "React",
       ".NET",
       "MySQL",
+      "REST APIs",
       "AWS",
       "Azure",
       "Git",
@@ -238,4 +239,5 @@ export const softSkills = [
   "Adaptability and Flexibility",
   "Independent and Collaborative Working",
   "Leadership & Teamwork",
+  "Attention to Detail",
 ];
