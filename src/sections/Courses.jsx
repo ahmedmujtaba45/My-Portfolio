@@ -12,7 +12,7 @@ export default function Courses() {
             <div className="h-px w-12 bg-accent/60" />
           </div>
           <h2 className="font-display text-5xl lg:text-6xl font-bold text-cream mb-3">
-            Additional <span className="italic text-cream/40">Courses</span>
+            Professional <span className="italic text-cream/40">Certifications</span>
           </h2>
           <div className="section-line" />
         </RevealSection>
